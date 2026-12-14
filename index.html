@@ -77,6 +77,7 @@
       .banner-slide.active {
         opacity: 1;
         position: relative;
+        height: 100%; /* sin esto queda una franja negra debajo de la imagen */
         pointer-events: auto;
       }
       .banner-slide img {
@@ -86,6 +87,7 @@
         object-position: center;
         display: block;
       }
+      .banner-slide a { display: block; height: 100%; }
       /* Flechas */
       .carousel-arrow {
         position: absolute;
@@ -182,6 +184,7 @@
           <a href="#bachillerato" class="hover:text-red-700 transition">Bachillerato</a>
           <a href="#programas-destacados" class="hover:text-red-700 transition">Cursos Técnicos</a>
           <a href="#metodologia" class="hover:text-red-700 transition">Metodología</a>
+          <a href="/icfes" class="text-red-700 font-bold hover:text-red-800 transition">Inscripción ICFES</a>
 
           <!-- Dropdown Recursos -->
           <div class="relative">
@@ -210,7 +213,7 @@
             </div>
           </div>
 
-          <a href="https://app.rapictrl.com/reporte" target="_blank" class="relative group/tip flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-200 text-gray-500 hover:border-red-600 hover:text-red-700 hover:bg-red-50 transition duration-200">
+          <a href="https://academia.rapictrl.com/campus" target="_blank" class="relative group/tip flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-200 text-gray-500 hover:border-red-600 hover:text-red-700 hover:bg-red-50 transition duration-200">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
             </svg>
@@ -228,7 +231,7 @@
             
             <div id="login-dropdown-menu" class="dropdown-menu dropdown-hidden absolute right-0 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-gray-100 overflow-hidden z-50">
               <div class="py-1">
-                <a href="https://app.rapictrl.com/reporte" target="_blank" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-700 transition">
+                <a href="https://academia.rapictrl.com/campus" target="_blank" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-700 transition">
                   <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path></svg>
                   <div>
                     <span class="block font-bold">Soy Estudiante</span>
@@ -236,7 +239,7 @@
                   </div>
                 </a>
                 <div class="border-t border-gray-100"></div>
-                <a href="https://app.rapictrl.com/login" target="_blank" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-700 transition">
+                <a href="https://academia.rapictrl.com/login" target="_blank" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-red-50 hover:text-red-700 transition">
                   <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                   <div>
                     <span class="block font-bold">Soy Administrativo</span>
@@ -260,6 +263,7 @@
           <a href="#bachillerato" class="block py-3 px-4 rounded-lg hover:bg-gray-50">Bachillerato</a>
           <a href="#programas-destacados" class="block py-3 px-4 rounded-lg hover:bg-gray-50">Cursos Técnicos</a>
           <a href="#metodologia" class="block py-3 px-4 rounded-lg hover:bg-gray-50">Metodología</a>
+          <a href="/icfes" class="block py-3 px-4 rounded-lg text-red-700 font-bold hover:bg-red-50">Inscripción ICFES</a>
           <div class="border-t border-gray-100 my-2"></div>
           <p class="px-4 text-xs text-gray-400 uppercase font-bold mt-2">Recursos</p>
           <a href="https://drive.google.com/drive/folders/1Z38Ghi4LhhX8NAT9A0N6068EuED7irMl?usp=sharing" target="_blank" class="flex items-center gap-2 py-3 px-4 text-gray-700 hover:bg-red-50 hover:text-red-700 rounded-lg">
@@ -272,11 +276,11 @@
           </a>
           <div class="border-t border-gray-100 my-2"></div>
           <p class="px-4 text-xs text-gray-400 uppercase font-bold mt-2">Acceso a Usuarios</p>
-          <a href="https://app.rapictrl.com/reporte" target="_blank" class="flex items-center gap-2 py-3 px-4 text-red-700 font-bold hover:bg-red-50 rounded-lg">
+          <a href="https://academia.rapictrl.com/campus" target="_blank" class="flex items-center gap-2 py-3 px-4 text-red-700 font-bold hover:bg-red-50 rounded-lg">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
             Soy Estudiante
           </a>
-          <a href="https://app.rapictrl.com/login" class="flex items-center gap-2 py-3 px-4 text-gray-600 font-bold hover:bg-gray-50 rounded-lg">
+          <a href="https://academia.rapictrl.com/login" class="flex items-center gap-2 py-3 px-4 text-gray-600 font-bold hover:bg-gray-50 rounded-lg">
              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
              Soy Administrativo
           </a>
@@ -367,14 +371,33 @@
            ======================================================== -->
       <section id="banner-carousel" style="height: clamp(220px, 55vw, 600px);">
 
-        <!-- SLIDE 1 — imagen actual de fondo -->
+        <!-- INSCRIPCIÓN ICFES — abre el formulario. Una imagen por tamaño de pantalla -->
         <div class="banner-slide active">
-          <img src="slide1.png" alt="Banner institucional 1" />
+          <a href="/icfes">
+            <picture>
+              <source media="(max-width: 1199px)" srcset="/icfes/banner-celular.webp" />
+              <source media="(min-width: 1800px)" srcset="/icfes/banner-grande.webp" />
+              <img src="/icfes/banner.webp" alt="Inscripción para el ICFES. Llena tus datos en línea: inscríbete aquí" draggable="false" />
+            </picture>
+          </a>
         </div>
 
-        <!-- SLIDE 2 — reemplaza src con tu imagen -->
+        <!-- DIPLOMADOS EN SALUD -->
         <div class="banner-slide">
-          <img src="slide2.png" alt="Noticias" />
+          <picture>
+            <source media="(max-width: 1199px)" srcset="/banner/diplomados-celular.webp" />
+            <source media="(min-width: 1800px)" srcset="/banner/diplomados-grande.webp" />
+            <img src="/banner/diplomados.webp" alt="Nuevos diplomados en el sector de la salud: Enfermería Oncológica, Derecho Médico y Responsabilidad Civil, y Psicología Infantil" />
+          </picture>
+        </div>
+
+        <!-- EVALUACIONES -->
+        <div class="banner-slide">
+          <picture>
+            <source media="(max-width: 1199px)" srcset="/banner/evaluaciones-celular.webp" />
+            <source media="(min-width: 1800px)" srcset="/banner/evaluaciones-grande.webp" />
+            <img src="/banner/evaluaciones.webp" alt="Evaluaciones habilitadas en plataforma" />
+          </picture>
         </div>
 
         <!-- SLIDE 3 — reemplaza src con tu imagen -->
@@ -960,7 +983,7 @@
     </footer>
 
     <a
-      href="https://app.rapictrl.com/reporte"
+      href="https://academia.rapictrl.com/campus"
       target="_blank"
       class="fixed top-1/2 right-0 bg-red-600 text-white px-5 py-3 rounded-l-xl shadow-2xl hover:bg-red-700 transition-all duration-300 z-50 font-bold flex items-center gap-2 transform translate-x-full"
       id="consultar-notas-btn"
